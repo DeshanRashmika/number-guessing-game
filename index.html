@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>number guessing game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Number Guessing Game</h1>
+        
+        <div class="game-card">
+            <div class="instructions">
+                <p>Guess a number between <strong>1 and 10</strong></p>
+            </div>
+            
+            <div class="input-group">
+                <input type="text" id="guessInput" placeholder="Enter your guess" autocomplete="off">
+                <button id="guess" onclick="NumberGuess();">Guess</button>
+            </div>
+            
+            <div id="feedback" class="feedback"></div>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Attempts:</span>
+                    <span id="attempts" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Difficulty:</span>
+                    <span id="difficulty" class="stat-value">Easy</span>
+                </div>
+            </div>
+            
+            <div class="hints-section">
+                <p id="hint" class="hint-text">Start guessing!</p>
+            </div>
+            
+            <button id="restart" class="restart-btn" onclick="location.reload();" style="display:none;">🔄 Play Again</button>
+        </div>
+        
+        <footer class="footer">
+            <p> • A fun number guessing game</p>
+        </footer>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
