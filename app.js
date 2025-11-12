@@ -3,9 +3,9 @@ let guessNumber = Math.floor(Math.random() * 10) + 1;
 let attempts = 0;
 let gameWon = false;
 let gameLost = false;
-const MAX_ATTEMPTS = 3;
+const MAX_ATTEMPTS = 4;
 
-console.log("Secret number:", guessNumber);
+console.log("guessing number:", guessNumber);
 
 function NumberGuess() {
   const guessInput = document.getElementById("guessInput");
@@ -29,7 +29,7 @@ function NumberGuess() {
 
   if (gameWon || gameLost) {
     feedback.textContent = gameWon 
-      ? "🎉 Game won!" 
+      ? "🎉 You Win !" 
       : "💔 Game Over! No more guesses allowed.";
     feedback.className = gameWon ? "success" : "error";
     return;
@@ -48,6 +48,7 @@ function NumberGuess() {
     updateDifficultyLevel();
 
   } else {
+    
 
     gameWon = true;
     feedback.textContent = `🎉 You won in ${attempts} attempt${attempts > 1 ? "s" : ""}!`;

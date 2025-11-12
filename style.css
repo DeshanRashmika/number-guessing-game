@@ -321,9 +321,4 @@ h1 {
   color: #bbb;
 }
 
-input[type="text"]::-webkit-outer-spin-button,
-input[type="text"]::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
 
